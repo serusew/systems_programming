@@ -1,0 +1,8 @@
+Погодный сервис (Python 3.10 или новее)
+
+Откройте терминал в этой папке.
+1. Установите библиотеки командой python -m pip install -r requirements.txt
+2. Скопируйте .env.example под именем .env и впишите свой ключ OpenWeatherMap после OPENWEATHER_API_KEY=.
+3. Запустите сервер командой python -m uvicorn main:app --reload
+4. Откройте http://127.0.0.1:8000/docs и выберите POST /weather/{city}. Нажмите Try it out, введите Иркутск и нажмите Execute. Повторите для других городов.
+5. GET /history покажет историю, GET /analytics — общую статистику, GET /analytics/{city} — статистику города и совет по одежде. Для удаления записей используйте DELETE /history/{city} с названием из истории.

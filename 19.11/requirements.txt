@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+aiosqlite
+requests
+python-dotenv
